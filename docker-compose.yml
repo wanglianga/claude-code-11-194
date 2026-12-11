@@ -1,0 +1,15 @@
+services:
+  weave-proof-desk:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        # 题目环境默认使用 npmmirror；如需官方源可在构建时覆盖：
+        #   docker compose build --build-arg NPM_REGISTRY=https://registry.npmjs.org
+        NPM_REGISTRY: https://registry.npmmirror.com
+    image: weave-proof-desk:1.0.0
+    container_name: weave-proof-desk
+    ports:
+      # 仅绑定本机回环；如需要局域网/平板访问，改为 "8765:80"。
+      - "127.0.0.1:8765:80"
+    restart: unless-stopped

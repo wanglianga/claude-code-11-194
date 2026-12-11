@@ -1,0 +1,742 @@
+{
+  "generatedAt": "2026-12-11T05:40:17.060Z",
+  "conditions": {
+    "viewport": {
+      "width": 800,
+      "height": 680
+    },
+    "emptyCache": "每轮全新 BrowserContext + Network.clearBrowserCache",
+    "cpuThrottlingRate": 4,
+    "downloadThroughputBps": 4194304,
+    "downloadThroughputMiBps": 4,
+    "latencyMs": 100,
+    "browserExecutable": "/home/node/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell",
+    "playwright": "1.65.1"
+  },
+  "pageErrors": [],
+  "requiredMetrics": {
+    "cellsPreparedBeforeFirstClickable": 307200,
+    "flipReprocessedCellsPerFlip": 307200,
+    "flipCount": 12,
+    "totalCellsReprocessedOnFlips": 3686400,
+    "retainedPaintedPixelsSimultaneously": 307200,
+    "explanation": "仅 #weave 一块 640×480 图案画布保留已绘像素（307200）；签认/光标标记为 pointer-events:none 的 DOM 覆盖层，不另占画布像素。"
+  },
+  "round1": {
+    "firstClickableNodeMs": 842,
+    "firstClickablePageMs": 417.5,
+    "weaveBytes": 307200,
+    "weaveKiB": 300,
+    "weavePaths": [
+      "/weave/A-1.bin"
+    ],
+    "pixelCompare": {
+      "mismatches": 0,
+      "firstMismatchByte": -1,
+      "actualBytes": 1228800,
+      "expectedBytes": 1228800
+    },
+    "frontClick": {
+      "text": "经纱 123 · 纬纱 234",
+      "warp": "123",
+      "weft": "234",
+      "face": "front"
+    }
+  },
+  "round2": {
+    "coldOpenMs": 944,
+    "flips": [
+      {
+        "i": 1,
+        "from": "front",
+        "to": "back",
+        "elapsedMs": 334,
+        "waitOk": true,
+        "paintMs": 12.8,
+        "cells": 307200,
+        "checksumOk": true,
+        "canvasHash": 3508977743,
+        "expectedHash": 3508977743
+      },
+      {
+        "i": 2,
+        "from": "back",
+        "to": "front",
+        "elapsedMs": 138,
+        "waitOk": true,
+        "paintMs": 9.9,
+        "cells": 307200,
+        "checksumOk": true,
+        "canvasHash": 3328743499,
+        "expectedHash": 3328743499
+      },
+      {
+        "i": 3,
+        "from": "front",
+        "to": "back",
+        "elapsedMs": 152,
+        "waitOk": true,
+        "paintMs": 9.1,
+        "cells": 307200,
+        "checksumOk": true,
+        "canvasHash": 3508977743,
+        "expectedHash": 3508977743
+      },
+      {
+        "i": 4,
+        "from": "back",
+        "to": "front",
+        "elapsedMs": 147,
+        "waitOk": true,
+        "paintMs": 7.3,
+        "cells": 307200,
+        "checksumOk": true,
+        "canvasHash": 3328743499,
+        "expectedHash": 3328743499
+      },
+      {
+        "i": 5,
+        "from": "front",
+        "to": "back",
+        "elapsedMs": 111,
+        "waitOk": true,
+        "paintMs": 7,
+        "cells": 307200,
+        "checksumOk": true,
+        "canvasHash": 3508977743,
+        "expectedHash": 3508977743
+      },
+      {
+        "i": 6,
+        "from": "back",
+        "to": "front",
+        "elapsedMs": 117,
+        "waitOk": true,
+        "paintMs": 7.2,
+        "cells": 307200,
+        "checksumOk": true,
+        "canvasHash": 3328743499,
+        "expectedHash": 3328743499
+      },
+      {
+        "i": 7,
+        "from": "front",
+        "to": "back",
+        "elapsedMs": 128,
+        "waitOk": true,
+        "paintMs": 10.7,
+        "cells": 307200,
+        "checksumOk": true,
+        "canvasHash": 3508977743,
+        "expectedHash": 3508977743
+      },
+      {
+        "i": 8,
+        "from": "back",
+        "to": "front",
+        "elapsedMs": 122,
+        "waitOk": true,
+        "paintMs": 6.9,
+        "cells": 307200,
+        "checksumOk": true,
+        "canvasHash": 3328743499,
+        "expectedHash": 3328743499
+      },
+      {
+        "i": 9,
+        "from": "front",
+        "to": "back",
+        "elapsedMs": 119,
+        "waitOk": true,
+        "paintMs": 9.3,
+        "cells": 307200,
+        "checksumOk": true,
+        "canvasHash": 3508977743,
+        "expectedHash": 3508977743
+      },
+      {
+        "i": 10,
+        "from": "back",
+        "to": "front",
+        "elapsedMs": 120,
+        "waitOk": true,
+        "paintMs": 9.5,
+        "cells": 307200,
+        "checksumOk": true,
+        "canvasHash": 3328743499,
+        "expectedHash": 3328743499
+      },
+      {
+        "i": 11,
+        "from": "front",
+        "to": "back",
+        "elapsedMs": 113,
+        "waitOk": true,
+        "paintMs": 7,
+        "cells": 307200,
+        "checksumOk": true,
+        "canvasHash": 3508977743,
+        "expectedHash": 3508977743
+      },
+      {
+        "i": 12,
+        "from": "back",
+        "to": "front",
+        "elapsedMs": 155,
+        "waitOk": true,
+        "paintMs": 38.5,
+        "cells": 307200,
+        "checksumOk": true,
+        "canvasHash": 3328743499,
+        "expectedHash": 3328743499
+      }
+    ],
+    "maxFlipElapsedMs": 334,
+    "maxFlipPaintMs": 38.5,
+    "storedMarks": [
+      {
+        "batch": "A",
+        "sample": 1,
+        "warp": 320,
+        "weft": 240,
+        "face": "front",
+        "at": 1796967609459,
+        "id": "bd80bd79-b3e1-43aa-b81f-eb3fc6486a80",
+        "signedAt": 1796967609579
+      }
+    ],
+    "restoredAfterReload": {
+      "batch": "A",
+      "sample": "1",
+      "label": "A 批 · 1 号 · 正面",
+      "cursorWarp": "320",
+      "cursorWeft": "240",
+      "cursorFace": "front",
+      "marker": {
+        "marker": "cursor",
+        "batch": "A",
+        "sample": "1",
+        "face": "front",
+        "warp": "320",
+        "weft": "240"
+      },
+      "history": 1,
+      "session": {
+        "batch": "A",
+        "sample": 1,
+        "face": "front",
+        "cursor": {
+          "batch": "A",
+          "sample": 1,
+          "warp": 320,
+          "weft": 240,
+          "face": "front",
+          "at": 1796967609459
+        },
+        "savedAt": 1796967610385
+      }
+    },
+    "reopenState": {
+      "batch": "A",
+      "sample": "1",
+      "cursorWarp": "320",
+      "history": 1
+    },
+    "rapidSwitch": {
+      "paintKey": "B:1:正",
+      "selectionKey": "B:1:正",
+      "loading": false,
+      "lastPaint": {
+        "reason": "switch",
+        "batch": "B",
+        "sample": 1,
+        "face": "front",
+        "cells": 307200,
+        "paintMs": 5.5,
+        "id": 4,
+        "at": 2174.5
+      }
+    },
+    "coldRace": {
+      "clickAtMs": 141,
+      "switchMs": 521,
+      "cursorImmediately": {
+        "text": "请点补织格",
+        "warp": "",
+        "weft": "",
+        "face": ""
+      },
+      "cursorAfter": {
+        "text": "请点补织格",
+        "warp": "",
+        "weft": "",
+        "face": ""
+      },
+      "marksCount": 0,
+      "blockedClicks": 0,
+      "bReady": {
+        "ok": true,
+        "elapsedMs": 331,
+        "key": "B:1:正"
+      },
+      "bPixel": {
+        "mismatches": 0,
+        "firstMismatchByte": -1,
+        "actualBytes": 1228800,
+        "expectedBytes": 1228800
+      },
+      "bCursor": {
+        "text": "经纱 250 · 纬纱 350",
+        "warp": "250",
+        "weft": "350",
+        "face": "front"
+      },
+      "metrics": {
+        "batch": "B",
+        "sample": 1,
+        "face": "front",
+        "selectionKey": "B:1:正",
+        "paintKey": "B:1:正",
+        "clickable": true,
+        "loading": false,
+        "cursor": {
+          "batch": "B",
+          "sample": 1,
+          "warp": 250,
+          "weft": 350,
+          "face": "front",
+          "at": 1796967616485
+        },
+        "marksCount": 0,
+        "message": "",
+        "firstClickableMs": 1042.1000000014901,
+        "cellsPreparedBeforeFirstClickable": 307200,
+        "retainedPaintedPixels": 307200,
+        "flips": [],
+        "paints": [
+          {
+            "reason": "initial",
+            "batch": "A",
+            "sample": 1,
+            "face": "front",
+            "cells": 307200,
+            "paintMs": 80.30000000447035,
+            "id": 1,
+            "at": 1604.0999999940395
+          },
+          {
+            "reason": "switch",
+            "batch": "B",
+            "sample": 1,
+            "face": "front",
+            "cells": 307200,
+            "paintMs": 10.299999997019768,
+            "id": 2,
+            "at": 2218.2999999970198
+          }
+        ],
+        "loads": [
+          {
+            "id": 1,
+            "batch": "A",
+            "sample": 1,
+            "at": 1108.0999999940395,
+            "outcome": "commit",
+            "bytes": 307200,
+            "ms": 398.3999999985099
+          },
+          {
+            "id": 2,
+            "batch": "B",
+            "sample": 1,
+            "at": 1900.8999999985099,
+            "outcome": "commit",
+            "bytes": 307200,
+            "ms": 231.29999999701977
+          }
+        ],
+        "signs": [],
+        "blockedClicks": 0
+      },
+      "weave": [
+        {
+          "path": "/weave/A-1.bin",
+          "status": 200,
+          "contentLength": 0,
+          "bodyBytes": 307200
+        },
+        {
+          "path": "/weave/B-1.bin",
+          "status": 200,
+          "contentLength": 0,
+          "bodyBytes": 307200
+        }
+      ]
+    },
+    "metrics": {
+      "firstClickableMs": 631.1000000014901,
+      "cellsPreparedBeforeFirstClickable": 307200,
+      "retainedPaintedPixels": 307200,
+      "loads": [
+        {
+          "id": 1,
+          "batch": "A",
+          "sample": 1,
+          "at": 842.2000000029802,
+          "outcome": "commit",
+          "bytes": 307200,
+          "ms": 226.69999999552965
+        },
+        {
+          "id": 2,
+          "batch": "B",
+          "sample": 1,
+          "at": 1275.3000000044703,
+          "outcome": "commit",
+          "bytes": 307200,
+          "ms": 275.5
+        },
+        {
+          "id": 3,
+          "batch": "A",
+          "sample": 1,
+          "at": 2101.3000000044703,
+          "outcome": "commit",
+          "bytes": 307200,
+          "ms": 3.8000000044703484
+        },
+        {
+          "id": 4,
+          "batch": "B",
+          "sample": 1,
+          "at": 2160.5,
+          "outcome": "commit",
+          "bytes": 307200,
+          "ms": 4.800000004470348
+        },
+        {
+          "id": 5,
+          "batch": "A",
+          "sample": 1,
+          "at": 2470.7000000029802,
+          "outcome": "commit",
+          "bytes": 307200,
+          "ms": 1.1000000014901161
+        }
+      ],
+      "paints": [
+        {
+          "reason": "initial",
+          "batch": "A",
+          "sample": 1,
+          "face": "front",
+          "cells": 307200,
+          "paintMs": 20,
+          "id": 1,
+          "at": 1101.3000000044703
+        },
+        {
+          "reason": "switch",
+          "batch": "B",
+          "sample": 1,
+          "face": "front",
+          "cells": 307200,
+          "paintMs": 7.199999995529652,
+          "id": 2,
+          "at": 1564.5
+        },
+        {
+          "reason": "switch",
+          "batch": "A",
+          "sample": 1,
+          "face": "front",
+          "cells": 307200,
+          "paintMs": 18.5,
+          "id": 3,
+          "at": 2133.60000000149
+        },
+        {
+          "reason": "switch",
+          "batch": "B",
+          "sample": 1,
+          "face": "front",
+          "cells": 307200,
+          "paintMs": 5.5,
+          "id": 4,
+          "at": 2174.5
+        },
+        {
+          "reason": "switch",
+          "batch": "A",
+          "sample": 1,
+          "face": "front",
+          "cells": 307200,
+          "paintMs": 6.399999998509884,
+          "id": 5,
+          "at": 2480.2000000029802
+        }
+      ],
+      "flips": [],
+      "signs": [],
+      "blockedClicks": 0
+    },
+    "network": {
+      "reopenedWeave": [
+        {
+          "path": "/weave/A-1.bin",
+          "status": 200,
+          "contentLength": 0,
+          "bodyBytes": 307200
+        },
+        {
+          "path": "/weave/B-1.bin",
+          "status": 200,
+          "contentLength": 0,
+          "bodyBytes": 307200
+        }
+      ],
+      "reopenedWeaveBytes": 614400,
+      "pageWeave": [
+        {
+          "path": "/weave/A-1.bin",
+          "status": 200,
+          "contentLength": 0,
+          "bodyBytes": 307200
+        },
+        {
+          "path": "/weave/A-1.bin",
+          "status": 200,
+          "contentLength": 0,
+          "bodyBytes": 307200
+        }
+      ],
+      "raceWeave": [
+        {
+          "path": "/weave/A-1.bin",
+          "status": 200,
+          "contentLength": 0,
+          "bodyBytes": 307200
+        },
+        {
+          "path": "/weave/B-1.bin",
+          "status": 200,
+          "contentLength": 0,
+          "bodyBytes": 307200
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "R1 首次正确画面 ≤2000ms 可点",
+      "pass": true,
+      "detail": "{\"nodeMs\":842,\"pageMs\":417.5,\"pollElapsedMs\":457}"
+    },
+    {
+      "name": "R1 首帧准备纹样格数 = 307200",
+      "pass": true,
+      "detail": "{\"cells\":307200}"
+    },
+    {
+      "name": "R1 A-1 正面逐像素与 bin 记录一致",
+      "pass": true,
+      "detail": "{\"mismatches\":0,\"firstMismatchByte\":-1,\"actualBytes\":1228800,\"expectedBytes\":1228800}"
+    },
+    {
+      "name": "R1 正面点选物理坐标映射正确",
+      "pass": true,
+      "detail": "{\"text\":\"经纱 123 · 纬纱 234\",\"warp\":\"123\",\"weft\":\"234\",\"face\":\"front\"}"
+    },
+    {
+      "name": "R1 织样资料实际收到 ≤340 KiB",
+      "pass": true,
+      "detail": "{\"bytes\":307200,\"KiB\":\"300.00\",\"limitKiB\":340,\"requests\":[\"/weave/A-1.bin\"]}"
+    },
+    {
+      "name": "R1 只请求 A-1.bin（无 whole/group 大文件）",
+      "pass": true,
+      "detail": "[\"/weave/A-1.bin\"]"
+    },
+    {
+      "name": "R1 A-1.bin 字节数 = 307200",
+      "pass": true,
+      "detail": "{\"path\":\"/weave/A-1.bin\",\"status\":200,\"contentLength\":0,\"bodyBytes\":307200}"
+    },
+    {
+      "name": "R2 冷开 A-1 首帧可点",
+      "pass": true,
+      "detail": "{\"coldOpenMs\":944,\"pageMs\":522.7999999970198}"
+    },
+    {
+      "name": "R2 A-1 初始正面纹样一致",
+      "pass": true,
+      "detail": "{\"mismatches\":0,\"firstMismatchByte\":-1,\"actualBytes\":1228800,\"expectedBytes\":1228800}"
+    },
+    {
+      "name": "R2 翻面 #1 front→back ≤400ms 且画面正确",
+      "pass": true,
+      "detail": "{\"elapsedMs\":334,\"paintMs\":12.8,\"cells\":307200,\"checksumOk\":true}"
+    },
+    {
+      "name": "R2 反面点击 (屏幕539,200) 还原物理坐标 warp=100",
+      "pass": true,
+      "detail": "{\"text\":\"经纱 100 · 纬纱 200\",\"warp\":\"100\",\"weft\":\"200\",\"face\":\"back\"}"
+    },
+    {
+      "name": "R2 翻面 #2 back→front ≤400ms 且画面正确",
+      "pass": true,
+      "detail": "{\"elapsedMs\":138,\"paintMs\":9.9,\"cells\":307200,\"checksumOk\":true}"
+    },
+    {
+      "name": "R2 翻面 #3 front→back ≤400ms 且画面正确",
+      "pass": true,
+      "detail": "{\"elapsedMs\":152,\"paintMs\":9.1,\"cells\":307200,\"checksumOk\":true}"
+    },
+    {
+      "name": "R2 翻面 #4 back→front ≤400ms 且画面正确",
+      "pass": true,
+      "detail": "{\"elapsedMs\":147,\"paintMs\":7.3,\"cells\":307200,\"checksumOk\":true}"
+    },
+    {
+      "name": "R2 翻面 #5 front→back ≤400ms 且画面正确",
+      "pass": true,
+      "detail": "{\"elapsedMs\":111,\"paintMs\":7,\"cells\":307200,\"checksumOk\":true}"
+    },
+    {
+      "name": "R2 翻面 #6 back→front ≤400ms 且画面正确",
+      "pass": true,
+      "detail": "{\"elapsedMs\":117,\"paintMs\":7.2,\"cells\":307200,\"checksumOk\":true}"
+    },
+    {
+      "name": "R2 翻面 #7 front→back ≤400ms 且画面正确",
+      "pass": true,
+      "detail": "{\"elapsedMs\":128,\"paintMs\":10.7,\"cells\":307200,\"checksumOk\":true}"
+    },
+    {
+      "name": "R2 翻面 #8 back→front ≤400ms 且画面正确",
+      "pass": true,
+      "detail": "{\"elapsedMs\":122,\"paintMs\":6.9,\"cells\":307200,\"checksumOk\":true}"
+    },
+    {
+      "name": "R2 翻面 #9 front→back ≤400ms 且画面正确",
+      "pass": true,
+      "detail": "{\"elapsedMs\":119,\"paintMs\":9.3,\"cells\":307200,\"checksumOk\":true}"
+    },
+    {
+      "name": "R2 翻面 #10 back→front ≤400ms 且画面正确",
+      "pass": true,
+      "detail": "{\"elapsedMs\":120,\"paintMs\":9.5,\"cells\":307200,\"checksumOk\":true}"
+    },
+    {
+      "name": "R2 翻面 #11 front→back ≤400ms 且画面正确",
+      "pass": true,
+      "detail": "{\"elapsedMs\":113,\"paintMs\":7,\"cells\":307200,\"checksumOk\":true}"
+    },
+    {
+      "name": "R2 翻面 #12 back→front ≤400ms 且画面正确",
+      "pass": true,
+      "detail": "{\"elapsedMs\":155,\"paintMs\":38.5,\"cells\":307200,\"checksumOk\":true}"
+    },
+    {
+      "name": "R2 十二次翻面后回到正面纹样仍一致",
+      "pass": true,
+      "detail": "{\"mismatches\":0,\"firstMismatchByte\":-1,\"actualBytes\":1228800,\"expectedBytes\":1228800}"
+    },
+    {
+      "name": "R2 签认前选点坐标正确且签认按钮可用",
+      "pass": true,
+      "detail": "{\"signCursor\":{\"text\":\"经纱 320 · 纬纱 240\",\"warp\":\"320\",\"weft\":\"240\",\"face\":\"front\"},\"signDisabled\":false}"
+    },
+    {
+      "name": "R2 签认提示与 localStorage 记录正确",
+      "pass": true,
+      "detail": "{\"messageText\":\"补织格已签认（A 批 1 号 · 正面 · 经纱 320 · 纬纱 240）\",\"lastStored\":{\"batch\":\"A\",\"sample\":1,\"warp\":320,\"weft\":240,\"face\":\"front\",\"at\":1796967609459,\"id\":\"bd80bd79-b3e1-43aa-b81f-eb3fc6486a80\",\"signedAt\":1796967609579},\"historyCount\":1}"
+    },
+    {
+      "name": "R2 历史列表渲染签认条目",
+      "pass": true,
+      "detail": "{\"historyCount\":1}"
+    },
+    {
+      "name": "R2 刷新后恢复 A 批 1 号正面",
+      "pass": true,
+      "detail": "{\"reloadPaint\":{\"ok\":true,\"elapsedMs\":453,\"key\":\"A:1:正\"},\"restoredAfterReload\":{\"batch\":\"A\",\"sample\":\"1\",\"label\":\"A 批 · 1 号 · 正面\",\"cursorWarp\":\"320\",\"cursorWeft\":\"240\",\"cursorFace\":\"front\",\"marker\":{\"marker\":\"cursor\",\"batch\":\"A\",\"sample\":\"1\",\"face\":\"front\",\"warp\":\"320\",\"weft\":\"240\"},\"history\":1,\"session\":{\"batch\":\"A\",\"sample\":1,\"face\":\"front\",\"cursor\":{\"batch\":\"A\",\"sample\":1,\"warp\":320,\"weft\":240,\"face\":\"front\",\"at\":1796967609459},\"savedAt\":1796967610385}}}"
+    },
+    {
+      "name": "R2 刷新后找回签认时布面位置 (320,240)",
+      "pass": true,
+      "detail": "{\"batch\":\"A\",\"sample\":\"1\",\"label\":\"A 批 · 1 号 · 正面\",\"cursorWarp\":\"320\",\"cursorWeft\":\"240\",\"cursorFace\":\"front\",\"marker\":{\"marker\":\"cursor\",\"batch\":\"A\",\"sample\":\"1\",\"face\":\"front\",\"warp\":\"320\",\"weft\":\"240\"},\"history\":1,\"session\":{\"batch\":\"A\",\"sample\":1,\"face\":\"front\",\"cursor\":{\"batch\":\"A\",\"sample\":1,\"warp\":320,\"weft\":240,\"face\":\"front\",\"at\":1796967609459},\"savedAt\":1796967610385}}"
+    },
+    {
+      "name": "R2 刷新后签认记录仍在历史列表",
+      "pass": true,
+      "detail": "{\"history\":1}"
+    },
+    {
+      "name": "R2 关页重开后打开原批次/样号并找回位置",
+      "pass": true,
+      "detail": "{\"batch\":\"A\",\"sample\":\"1\",\"cursorWarp\":\"320\",\"history\":1}"
+    },
+    {
+      "name": "R2 切 B 批同号 ≤2000ms 且画面正确",
+      "pass": true,
+      "detail": "{\"switchMs\":398,\"ok\":true,\"elapsedMs\":275,\"paintKey\":\"B:1:正\",\"metricsKey\":\"B:1:正\",\"firstClickableMs\":631.1000000014901,\"cells\":307200,\"rectWidth\":640,\"rectHeight\":480}"
+    },
+    {
+      "name": "R2 B-1 正面逐像素与 bin 一致（确为 B 片布）",
+      "pass": true,
+      "detail": "{\"mismatches\":0,\"firstMismatchByte\":-1,\"actualBytes\":1228800,\"expectedBytes\":1228800}"
+    },
+    {
+      "name": "R2 B 批点选归属 B 片布物理坐标",
+      "pass": true,
+      "detail": "{\"bCursor\":{\"text\":\"经纱 400 · 纬纱 120\",\"warp\":\"400\",\"weft\":\"120\",\"face\":\"front\"},\"lastClick\":{\"accepted\":true,\"batch\":\"B\",\"sample\":1,\"face\":\"front\",\"screenX\":400,\"screenY\":120,\"warp\":400,\"weft\":120,\"at\":2042.3999999985099}}"
+    },
+    {
+      "name": "R2 快速连切后最终画面稳定为 B-1",
+      "pass": true,
+      "detail": "{\"rapid\":{\"ok\":true,\"elapsedMs\":24,\"key\":\"B:1:正\"},\"rapidState\":{\"paintKey\":\"B:1:正\",\"selectionKey\":\"B:1:正\",\"loading\":false,\"lastPaint\":{\"reason\":\"switch\",\"batch\":\"B\",\"sample\":1,\"face\":\"front\",\"cells\":307200,\"paintMs\":5.5,\"id\":4,\"at\":2174.5}},\"hashMatch\":true}"
+    },
+    {
+      "name": "R2 最后一次绘制身份与最终选择一致（B-1）",
+      "pass": true,
+      "detail": "{\"reason\":\"switch\",\"batch\":\"B\",\"sample\":1,\"face\":\"front\",\"cells\":307200,\"paintMs\":5.5,\"id\":4,\"at\":2174.5}"
+    },
+    {
+      "name": "R2 page2 切回 A-1 画面正确",
+      "pass": true,
+      "detail": "{\"mismatches\":0,\"firstMismatchByte\":-1,\"actualBytes\":1228800,\"expectedBytes\":1228800}"
+    },
+    {
+      "name": "R2 新画面就绪后点击正常映射 A 坐标",
+      "pass": true,
+      "detail": "{\"text\":\"经纱 200 · 纬纱 300\",\"warp\":\"200\",\"weft\":\"300\",\"face\":\"front\"}"
+    },
+    {
+      "name": "R2-cold 切 B 加载在途点击被拦截，旧 A 图不收点",
+      "pass": true,
+      "detail": "{\"raceClickAtMs\":141,\"raceSwitchMs\":521,\"raceCursorImmediately\":{\"text\":\"请点补织格\",\"warp\":\"\",\"weft\":\"\",\"face\":\"\"},\"raceCursorAfter\":{\"text\":\"请点补织格\",\"warp\":\"\",\"weft\":\"\",\"face\":\"\"},\"raceMarksCount\":0,\"raceBlocked\":0,\"raceBReady\":{\"ok\":true,\"elapsedMs\":331,\"key\":\"B:1:正\"}}"
+    },
+    {
+      "name": "R2-cold B 批切换 ≤2000ms 且画面正确",
+      "pass": true,
+      "detail": "{\"raceSwitchMs\":521,\"raceBReady\":{\"ok\":true,\"elapsedMs\":331,\"key\":\"B:1:正\"}}"
+    },
+    {
+      "name": "R2-cold B-1 逐像素纹样正确",
+      "pass": true,
+      "detail": "{\"mismatches\":0,\"firstMismatchByte\":-1,\"actualBytes\":1228800,\"expectedBytes\":1228800}"
+    },
+    {
+      "name": "R2-cold B 帧就绪后点击映射 B 物理坐标",
+      "pass": true,
+      "detail": "{\"text\":\"经纱 250 · 纬纱 350\",\"warp\":\"250\",\"weft\":\"350\",\"face\":\"front\"}"
+    },
+    {
+      "name": "全程无未捕获页面错误或 console.error",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "allPass": true
+}

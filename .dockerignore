@@ -1,0 +1,11 @@
+node_modules
+dist
+reports
+.git
+.gitignore
+fixture-src
+/tmp
+*.log
+Dockerfile
+docker-compose.yml
+.dockerignore
